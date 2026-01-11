@@ -1,0 +1,186 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Unity_Projects\\TheGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|c:\\unity_projects\\thegame\\assets\\scripts\\teleport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\teleport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|c:\\unity_projects\\thegame\\assets\\scripts\\player\\playerhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playerhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|C:\\Unity_Projects\\TheGame\\assets\\scripts\\mainmenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mainmenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|C:\\Unity_Projects\\TheGame\\assets\\scripts\\monster\\enemyhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\monster\\enemyhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|C:\\Unity_Projects\\TheGame\\assets\\scripts\\explode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\explode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|C:\\Unity_Projects\\TheGame\\assets\\scriptable objects\\projectilecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|solutionrelative:assets\\scriptable objects\\projectilecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|C:\\Unity_Projects\\TheGame\\assets\\scripts\\monster\\meleeenemyattack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\monster\\meleeenemyattack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|C:\\Unity_Projects\\TheGame\\assets\\scripts\\monster\\enemyattack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\monster\\enemyattack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|C:\\Unity_Projects\\TheGame\\assets\\scripts\\monster\\enemyperception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\monster\\enemyperception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|C:\\Unity_Projects\\TheGame\\assets\\scripts\\monster\\enemybrain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DEA2A83-20D3-BCD3-69D6-835896A69D33}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\monster\\enemybrain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "teleport.cs",
+              "DocumentMoniker": "C:\\Unity_Projects\\TheGame\\Assets\\Scripts\\teleport.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\teleport.cs",
+              "ToolTip": "C:\\Unity_Projects\\TheGame\\Assets\\Scripts\\teleport.cs",
+              "RelativeToolTip": "Assets\\Scripts\\teleport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T19:08:05.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProjectileContext.cs",
+              "DocumentMoniker": "C:\\Unity_Projects\\TheGame\\Assets\\Scriptable Objects\\ProjectileContext.cs",
+              "RelativeDocumentMoniker": "Assets\\Scriptable Objects\\ProjectileContext.cs",
+              "ToolTip": "C:\\Unity_Projects\\TheGame\\Assets\\Scriptable Objects\\ProjectileContext.cs",
+              "RelativeToolTip": "Assets\\Scriptable Objects\\ProjectileContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T18:27:21.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EnemyHealth.cs",
+              "DocumentMoniker": "C:\\Unity_Projects\\TheGame\\Assets\\Scripts\\Monster\\EnemyHealth.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Monster\\EnemyHealth.cs",
+              "ToolTip": "C:\\Unity_Projects\\TheGame\\Assets\\Scripts\\Monster\\EnemyHealth.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Monster\\EnemyHealth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T18:26:47.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "explode.cs",
+              "DocumentMoniker": "C:\\Unity_Projects\\TheGame\\Assets\\Scripts\\explode.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\explode.cs",
+              "ToolTip": "C:\\Unity_Projects\\TheGame\\Assets\\Scripts\\explode.cs",
+              "RelativeToolTip": "Assets\\Scripts\\explode.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T18:11:14.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainMenuController.cs",
+              "DocumentMoniker": "C:\\Unity_Projects\\TheGame\\Assets\\Scripts\\MainMenuController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MainMenuController.cs",
+              "ToolTip": "C:\\Unity_Projects\\TheGame\\Assets\\Scripts\\MainMenuController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MainMenuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T17:29:44.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerHealth.cs",
+              "DocumentMoniker": "C:\\Unity_Projects\\TheGame\\Assets\\Scripts\\Player\\PlayerHealth.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerHealth.cs",
+              "ToolTip": "C:\\Unity_Projects\\TheGame\\Assets\\Scripts\\Player\\PlayerHealth.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerHealth.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAkwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T15:26:54.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MeleeEnemyAttack.cs",
+              "DocumentMoniker": "C:\\Unity_Projects\\TheGame\\Assets\\Scripts\\Monster\\MeleeEnemyAttack.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Monster\\MeleeEnemyAttack.cs",
+              "ToolTip": "C:\\Unity_Projects\\TheGame\\Assets\\Scripts\\Monster\\MeleeEnemyAttack.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Monster\\MeleeEnemyAttack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T15:19:35.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EnemyAttack.cs",
+              "DocumentMoniker": "C:\\Unity_Projects\\TheGame\\Assets\\Scripts\\Monster\\EnemyAttack.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Monster\\EnemyAttack.cs",
+              "ToolTip": "C:\\Unity_Projects\\TheGame\\Assets\\Scripts\\Monster\\EnemyAttack.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Monster\\EnemyAttack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T15:19:21.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EnemyPerception.cs",
+              "DocumentMoniker": "C:\\Unity_Projects\\TheGame\\Assets\\Scripts\\Monster\\EnemyPerception.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Monster\\EnemyPerception.cs",
+              "ToolTip": "C:\\Unity_Projects\\TheGame\\Assets\\Scripts\\Monster\\EnemyPerception.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Monster\\EnemyPerception.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T15:20:53.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EnemyBrain.cs",
+              "DocumentMoniker": "C:\\Unity_Projects\\TheGame\\Assets\\Scripts\\Monster\\EnemyBrain.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Monster\\EnemyBrain.cs",
+              "ToolTip": "C:\\Unity_Projects\\TheGame\\Assets\\Scripts\\Monster\\EnemyBrain.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Monster\\EnemyBrain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T15:19:01.715Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
